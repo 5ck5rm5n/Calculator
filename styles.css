@@ -1,0 +1,135 @@
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    font-family: roboto;
+}
+
+#outer{
+
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: #222;
+    transition: all ease 0.3s;
+
+    border: 2px solid #444;
+    border-radius: 12px;
+   
+   
+}
+
+#outer:hover{
+    background-color: azure;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    height: 300px;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+
+}
+
+.button{
+    width: 50px;
+    height: 50px;
+    background-color: azure;
+    border-radius: 14px;
+    color: black;
+    cursor: pointer;
+    transition: all ease 0.3s;
+    font-weight: 700;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+
+}
+
+.colorful {
+    background-color: var(--bg);
+    color: #fff;
+    border: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.colorful:hover {
+    background-color: var(--bg-hover, #000);
+    filter: brightness(1.15);
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+.button.show{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.button:hover{
+    background-color: azure;
+    color: black;
+    border: 2px solid black;
+    font-weight: 600;
+
+}
+.buttons{
+    
+    margin: 15px 0px;
+    width: 190px;
+    height: 300px;
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    
+}
+
+#result{
+    width: 250px;
+    height: 50px;
+    background-color: #222;
+    color: azure;
+    border-radius: 20px;
+    margin-top: 25px;
+    border: 2px solid azure;
+    display: flex;
+    flex-direction: row;
+    justify-content:end;
+    align-items:center;
+    flex-wrap: wrap;
+    padding-right: 20px;
+    transition: all ease 0.3s;
+
+    overflow: hidden;       
+    text-overflow: ellipsis;
+    white-space: nowrap;    
+    font-size: 1rem;     
+}
+
+#result:hover{
+    background-color: azure;
+    color: #000;
+    border: 2px solid black;
+}
+
+.operator{
+    width: 50px;
+    height: 300px;
+    display: grid;
+    grid-template-columns: repeat(1, 50px);
+    margin-left: 50px;
+  
+}
+
+
+
